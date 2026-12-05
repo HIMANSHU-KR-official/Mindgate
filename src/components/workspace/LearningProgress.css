@@ -1,0 +1,106 @@
+.progress-panel {
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.progress-panel__head {
+  display: flex;
+  flex-direction: column;
+}
+
+.progress-panel__kicker {
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--color-text-muted);
+  margin-bottom: 2px;
+}
+
+.progress-panel__title {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+}
+
+.progress-ledger {
+  margin: 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.progress-ledger__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding: 9px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.progress-ledger__key {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.progress-ledger__val {
+  margin: 0;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  text-align: right;
+}
+
+.progress-ledger__count {
+  font-size: var(--text-xs);
+}
+
+.turn-ticks {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.turn-tick {
+  width: 12px;
+  height: 5px;
+  border-radius: 1px;
+  background-color: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.turn-tick.is-used {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.node-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.node-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface-subtle);
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.node-dot.is-available {
+  background-color: var(--color-success);
+  border-color: var(--color-success);
+}
+
+.progress-panel__note {
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,48 @@
+/* MINDMATE Design System Tokens */
+:root {
+  /* Signature Accent & Ink */
+  --color-primary: #c8431b;
+  --color-secondary: #2e2c27;
+
+  /* Warm Neutral Surfaces */
+  --color-bg: #f7f5f0;
+  --color-surface: #fcfbf8;
+  --color-surface-subtle: #efeae1;
+
+  /* Controlled Dark Surfaces */
+  --color-dark-surface: #1a1917;
+  --color-dark-elevated: #262421;
+  --color-dark-border: #36332e;
+
+  /* Typography Ink Hierarchy */
+  --color-text-primary: #181715;
+  --color-text-secondary: #4c4942;
+  --color-text-muted: #757168;
+
+  /* Borders */
+  --color-border: #dcd6ca;
+
+  /* Semantic Colors */
+  --color-success: #1f6b52;
+  --color-warning: #a16207;
+  --color-error: #b91c1c;
+
+  /* Spacing Scale */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 36px;
+
+  /* Typography Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.875rem;
+
+  /* Radii & Subtle Depth */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --shadow-card: 0 2px 8px rgba(24, 23, 21, 0.05), 0 1px 2px rgba(24, 23, 21, 0.04);
+}

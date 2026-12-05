@@ -1,0 +1,44 @@
+.learner-msg {
+  margin-left: var(--space-xl);
+  background-color: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  border-right: 3px solid var(--color-text-primary);
+  border-radius: var(--radius-sm);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.learner-msg__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.learner-msg__label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.learner-msg__time {
+  font-size: 10px;
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+.learner-msg__body {
+  font-size: var(--text-sm);
+  color: var(--color-text-primary);
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+@media (max-width: 640px) {
+  .learner-msg {
+    margin-left: var(--space-md);
+  }
+}
